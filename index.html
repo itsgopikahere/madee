@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apology to Baby Girl</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="page1" class="page active">
+        <div class="content">
+            <h1>My Dear <span class="highlight">Baby</span></h1>
+            <h2><span class="highlight">Baby Girl</span></h2>
+            <div id="typing1" class="typing-text"></div>
+            <div class="buttons">
+                <button onclick="nextPage()">Continue →</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="page2" class="page">
+        <div class="content">
+            <h1>What Happened... 😔</h1>
+            <div id="typing2" class="typing-text"></div>
+            <div class="apology-bar">
+                <div id="apologyLevel" class="apology-level"></div>
+            </div>
+            <div class="percentage"><span id="percent">0%</span> Accepted</div>
+            <div class="buttons">
+                <button onclick="prevPage()">← Back</button>
+                <button onclick="updateApology(true)">I Forgive You ❤️</button>
+                <button onclick="updateApology(false)">Still Hurt 😢</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="page3" class="page">
+        <div class="content happy">
+            <h1>Yay! We are <span class="highlight">Happy</span> Again! 🎉</h1>
+            <div id="typing3" class="typing-text"></div>
+            <div class="emoji-rain"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+   <audio id="bgMusic" loop>
+    <source src="music.mpeg" type="audio/mpeg">
+    Your browser does not support the audio element.
+</audio>
+
+<script>
+document.addEventListener("click", function () {
+    const music = document.getElementById("bgMusic");
+    music.play();
+}, { once: true });
+</script>
+</body>
+</html>
